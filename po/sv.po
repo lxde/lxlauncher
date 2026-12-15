@@ -70,7 +70,7 @@ msgstr "Anger om alla element ska ha samma storlek"
 #: ../src/misc.c:344
 #, c-format
 msgid "Command not found"
-msgstr "Kunde inte hitta kommando"
+msgstr "Kommandot hittades inte"
 
 #: ../data/lxde-language.directory.in.h:1
 msgid "Language"
@@ -90,7 +90,7 @@ msgstr "Spela upp"
 
 #: ../data/lxde-webmail.directory.in.h:1
 msgid "Web Mail"
-msgstr "Webben och E-post"
+msgstr "Webbpost"
 
 #: ../data/lxde-work.directory.in.h:1
 msgid "Work"
