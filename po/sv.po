@@ -33,7 +33,8 @@ msgstr "Gå tillbaka till \"%s\""
 msgid "Enable key navigation"
 msgstr "Aktivera tangentnavigering"
 
-# mailade pcman.tw@gmail.com om felstavningen till tab i den engelska versionen
+# mailade pcman.tw@gmail.com om felstavningen till tab i den engelska
+# versionen
 #: ../src/lxlauncher.c:904
 msgid ""
 "Allow users to use up/down/left/right/tab/enter keys to operate the "
@@ -73,7 +74,7 @@ msgstr "Kunde inte hitta kommando"
 
 #: ../data/lxde-language.directory.in.h:1
 msgid "Language"
-msgstr ""
+msgstr "Språk"
 
 #: ../data/lxde-learn.directory.in.h:1
 msgid "Learn"
